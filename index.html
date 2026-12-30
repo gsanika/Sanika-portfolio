@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Sanika Galgunde — ML · NLP · Data Science</title>
+<title>Sanika Galgunde — AI/ML · Full-Stack Developer</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
 :root{
   --bg:#0e0b08;--bg2:#130f0b;--surface:#1a1410;--surface2:#201a14;
-  --border:#2e2519;--rose:#e8836a;--amber:#d4a853;--cream:#f0e6d3:
+  --border:#2e2519;--rose:#e8836a;--amber:#d4a853;--cream:#f0e6d3;
   --sage:#7eb89a;--text:#ede6da;--muted:#8a7d6a;--dim:#2e2519;
 }
 html{scroll-behavior:smooth;}
@@ -38,7 +38,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;justify-content
 .hero-tag::before{content:'';width:32px;height:1px;background:var(--amber);}
 .hero-name{font-family:'Cormorant Garamond',serif;font-size:clamp(54px,7vw,92px);font-weight:700;line-height:.92;letter-spacing:-.02em;margin-bottom:16px;opacity:0;animation:up .8s .35s forwards;}
 .hero-name .line1{color:var(--text);}
-.hero-name .line2{font-style:italic;background:linear-gradient(135deg,var(--rose) 0%,var(--amber) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.hero-name .line2{padding-bottom:.14em;margin-bottom:-.14em;font-style:italic;background:linear-gradient(135deg,var(--rose) 0%,var(--amber) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
 .hero-role{font-size:15px;font-weight:500;color:var(--muted);margin-bottom:18px;letter-spacing:.03em;opacity:0;animation:up .8s .5s forwards;}
 .hero-role strong{color:var(--rose);font-weight:600;}
 .open-badge{display:inline-flex;align-items:center;gap:10px;background:rgba(126,184,154,.08);border:1px solid rgba(126,184,154,.25);padding:9px 18px;font-size:12px;color:var(--sage);margin-bottom:20px;opacity:0;animation:up .8s .55s forwards;}
@@ -195,6 +195,14 @@ footer p{font-size:12px;color:var(--dim);}
   .about-layout,.contact-layout{grid-template-columns:1fr;gap:36px;}
   .proj-grid,.skills-layout,.cert-grid,.ml-grid{grid-template-columns:1fr;}
   footer{flex-direction:column;gap:12px;padding:24px 20px;text-align:center;}
+  nav{flex-direction:column;gap:8px;}
+  .nav-links{flex-wrap:wrap;justify-content:center;gap:4px 16px;}
+  .hero-left{min-width:0;}
+  #hero{padding-top:170px;}
+}
+@media(hover:none){
+  body,.btn-warm,.btn-ghost,.btn-amber,.btn-send{cursor:auto;}
+  #c1,#c2{display:none;}
 }
 </style>
 </head>
@@ -227,12 +235,12 @@ footer p{font-size:12px;color:var(--dim);}
       <div class="line1">Sanika</div>
       <div class="line2">Galgunde</div>
     </h1>
-    <div class="hero-role"><strong>Learning ML · NLP · Deep Learning · Data Science</strong></div>
+    <div class="hero-role"><strong>AI/ML · NLP · RAG · Full-Stack Development</strong></div>
     <div class="open-badge">
       <span class="open-dot"></span>
       Open for Internships — ML · NLP · Data Science · Data Analyst · SAP ABAP
     </div>
-    <p class="hero-desc">2nd Year B.E. Computer Engineering student actively learning and building in ML &amp; NLP — prediction models, an Android app, and a full-stack platform. Growing fast.</p>
+    <p class="hero-desc">B.E. Computer Engineering student (class of 2028) building AI and web projects: document Q&amp;A with RAG, a local AI agent, ML apps and full-stack platforms.</p>
     <div class="hero-btns">
       <a href="#projects" class="btn-warm">View My Work ↓</a>
       <a href="mailto:galgundesanika@gmail.com" class="btn-ghost">Get In Touch</a>
@@ -247,7 +255,7 @@ footer p{font-size:12px;color:var(--dim);}
       <div class="pcbl"></div>
       <div class="photo-label">
         <span>Sanika Galgunde</span>
-        <span>B.E. CSE · 2nd Year</span>
+        <span>B.E. Computer · 2028</span>
       </div>
     </div>
   </div>
@@ -277,7 +285,7 @@ footer p{font-size:12px;color:var(--dim);}
       <div class="a-card">
         <div class="a-icon">🎓</div>
         <div>
-          <div class="a-title">B.E. Computer Engineering (2nd Year)</div>
+          <div class="a-title">B.E. Computer Engineering (2028)</div>
           <div class="a-sub">PCCOER, Ravet — Pimpri Chinchwad College of Engineering &amp; Research</div>
         </div>
       </div>
@@ -294,7 +302,6 @@ footer p{font-size:12px;color:var(--dim);}
           <div class="a-title">Core Focus Areas</div>
           <div class="a-sub">NLP · Machine Learning · Deep Learning · AI Agents</div>
         </div>
-      </div>
       </div>
     </div>
   </div>
@@ -316,6 +323,9 @@ footer p{font-size:12px;color:var(--dim);}
         <span class="sk-tag">Pandas</span>
         <span class="sk-tag">Data Preprocessing</span>
         <span class="sk-tag">Feature Engineering</span>
+        <span class="sk-tag">RAG</span>
+        <span class="sk-tag">FAISS</span>
+        <span class="sk-tag">LoRA Fine-tuning</span>
       </div>
     </div>
     <div class="sk-col reveal">
@@ -335,6 +345,7 @@ footer p{font-size:12px;color:var(--dim);}
       <div class="sk-tags">
         <span class="sk-tag">HTML / CSS</span>
         <span class="sk-tag">JavaScript</span>
+        <span class="sk-tag">React</span>
         <span class="sk-tag">Node.js</span>
         <span class="sk-tag">Express.js</span>
         <span class="sk-tag">MongoDB</span>
@@ -378,36 +389,102 @@ footer p{font-size:12px;color:var(--dim);}
   <div class="sec-kicker">03 — Work</div>
   <h2 class="sec-title reveal">Built &amp; <em>Shipped</em></h2>
   <div class="proj-grid">
-    <!-- existing static projects (no links) -->
-    <div class="p-card reveal">
-      <div class="p-num">01</div>
-      <div class="p-name">Hostel Leave Management System</div>
-      <div class="p-desc">Android app to digitize hostel leave requests with real-time multi-level approvals.</div>
-      <div class="p-stack">
-        <span class="p-tag">Android</span>
-        <span class="p-tag">Java</span>
-        <span class="p-tag">XML</span>
-        <span class="p-tag">Firebase</span>
+    <a href="https://documind-ft6ulfeyrwweucgcdnlxnp.streamlit.app" target="_blank" rel="noopener" class="p-card-link">
+      <div class="p-card reveal">
+        <div class="p-num">01</div>
+        <div class="p-name">DocuMind</div>
+        <div class="p-desc">Ask questions about your PDFs and see the file and page behind each answer. Handles scanned pages and simple tables.</div>
+        <div class="p-stack">
+          <span class="p-tag">Python</span>
+          <span class="p-tag">RAG</span>
+          <span class="p-tag">FAISS</span>
+          <span class="p-tag">LoRA</span>
+          <span class="p-tag">Streamlit</span>
+        </div>
       </div>
-    </div
-    <a href="https://gsanika.github.io/student_data_analysis/" target="_blank" class="p-card-link">        
-    <div class="p-card reveal">
-      <div class="p-num">03</div>
-      <div class="p-name">Student Performance Analysis</div>
-      <div class="p-desc">Analyzed student academic data to find performance patterns using Excel.</div>
-      <div class="p-stack">
-        <span class="p-tag">Microsoft Excel</span>
-        <span class="p-tag">Pivot Tables</span>
-        <span class="p-tag">Data Cleaning</span>
+    </a>
+    <a href="https://github.com/gsanika/Ragnarok" target="_blank" rel="noopener" class="p-card-link">
+      <div class="p-card reveal">
+        <div class="p-num">02</div>
+        <div class="p-name">Ragnarok</div>
+        <div class="p-desc">Personal AI agent that runs on your own machine using local models, with encrypted memory, voice control and approval for risky actions.</div>
+        <div class="p-stack">
+          <span class="p-tag">Python</span>
+          <span class="p-tag">Ollama</span>
+          <span class="p-tag">AI Agents</span>
+          <span class="p-tag">Whisper</span>
+        </div>
       </div>
-    </div>
-   
-    <!-- Sentiment Analysis (clickable) -->
-    <a href="https://sentiment-analysis-gs.streamlit.app/" target="_blank" class="p-card-link">
+    </a>
+    <a href="https://github.com/gsanika/Rag-Based-Ai-Assistant" target="_blank" rel="noopener" class="p-card-link">
+      <div class="p-card reveal">
+        <div class="p-num">03</div>
+        <div class="p-name">AI Document Assistant</div>
+        <div class="p-desc">Question answering over company documents (PDF, Word, text) with semantic search, summaries and page citations.</div>
+        <div class="p-stack">
+          <span class="p-tag">Python</span>
+          <span class="p-tag">RAG</span>
+          <span class="p-tag">Streamlit</span>
+        </div>
+      </div>
+    </a>
+    <a href="https://github.com/gsanika/LocalLinkUp" target="_blank" rel="noopener" class="p-card-link">
+      <div class="p-card reveal">
+        <div class="p-num">04</div>
+        <div class="p-name">LocalLink AI</div>
+        <div class="p-desc">Full-stack marketplace for local services in English, Hindi and Marathi, with user accounts.</div>
+        <div class="p-stack">
+          <span class="p-tag">React</span>
+          <span class="p-tag">Express</span>
+          <span class="p-tag">SQLite</span>
+        </div>
+      </div>
+    </a>
+    <a href="https://github.com/gsanika/BorrowLocal" target="_blank" rel="noopener" class="p-card-link">
       <div class="p-card reveal">
         <div class="p-num">05</div>
+        <div class="p-name">BorrowLocal</div>
+        <div class="p-desc">Neighbourhood lending app with item listings, borrow requests, real-time chat and a map view.</div>
+        <div class="p-stack">
+          <span class="p-tag">MongoDB</span>
+          <span class="p-tag">Express</span>
+          <span class="p-tag">React</span>
+          <span class="p-tag">Node.js</span>
+          <span class="p-tag">Socket.IO</span>
+        </div>
+      </div>
+    </a>
+    <a href="https://github.com/gsanika/Life-RPG" target="_blank" rel="noopener" class="p-card-link">
+      <div class="p-card reveal">
+        <div class="p-num">06</div>
+        <div class="p-name">Life RPG</div>
+        <div class="p-desc">Turns real-life goals into quests with XP, levels, gold and daily streaks.</div>
+        <div class="p-stack">
+          <span class="p-tag">React</span>
+          <span class="p-tag">Node.js</span>
+          <span class="p-tag">MongoDB</span>
+          <span class="p-tag">JWT</span>
+        </div>
+      </div>
+    </a>
+    <a href="https://ai-fitness-trainee-aoiwhzwihfso3yvf8abwzs.streamlit.app/" target="_blank" rel="noopener" class="p-card-link">
+      <div class="p-card reveal">
+        <div class="p-num">07</div>
+        <div class="p-name">AI Fitness Trainer</div>
+        <div class="p-desc">AI-powered fitness trainer that tracks exercise repetitions and provides real-time feedback using computer vision.</div>
+        <div class="p-stack">
+          <span class="p-tag">Python</span>
+          <span class="p-tag">Streamlit</span>
+          <span class="p-tag">OpenCV</span>
+          <span class="p-tag">MediaPipe</span>
+        </div>
+      </div>
+    </a>
+    <a href="https://sentiment-analysis-gs.streamlit.app/" target="_blank" rel="noopener" class="p-card-link">
+      <div class="p-card reveal">
+        <div class="p-num">08</div>
         <div class="p-name">Sentiment Analysis App</div>
-        <div class="p-desc">Real-time sentiment analysis of text using NLP and Streamlit. Classifies emotions as positive, negative, or neutral.</div>
+        <div class="p-desc">Real-time sentiment analysis of text using NLP and Streamlit. Classifies text as positive, negative, or neutral.</div>
         <div class="p-stack">
           <span class="p-tag">Python</span>
           <span class="p-tag">Streamlit</span>
@@ -416,18 +493,28 @@ footer p{font-size:12px;color:var(--dim);}
         </div>
       </div>
     </a>
-
-    <!-- AI Fitness Trainer (clickable) -->
-    <a href="https://ai-fitness-trainee-aoiwhzwihfso3yvf8abwzs.streamlit.app/" target="_blank" class="p-card-link">
+    <a href="https://github.com/gsanika/Leave-Form-app" target="_blank" rel="noopener" class="p-card-link">
       <div class="p-card reveal">
-        <div class="p-num">06</div>
-        <div class="p-name">AI Fitness Trainer</div>
-        <div class="p-desc">AI-powered fitness trainer that tracks exercise repetitions and provides real-time feedback using computer vision.</div>
+        <div class="p-num">09</div>
+        <div class="p-name">Hostel Leave Management System</div>
+        <div class="p-desc">Android app to digitize hostel leave requests with real-time multi-level approvals.</div>
         <div class="p-stack">
-          <span class="p-tag">Python</span>
-          <span class="p-tag">Streamlit</span>
-          <span class="p-tag">OpenCV</span>
-          <span class="p-tag">MediaPipe</span>
+          <span class="p-tag">Android</span>
+          <span class="p-tag">Java</span>
+          <span class="p-tag">XML</span>
+          <span class="p-tag">Firebase</span>
+        </div>
+      </div>
+    </a>
+    <a href="https://gsanika.github.io/student_data_analysis/" target="_blank" rel="noopener" class="p-card-link">
+      <div class="p-card reveal">
+        <div class="p-num">10</div>
+        <div class="p-name">Student Performance Analysis</div>
+        <div class="p-desc">Analyzed student academic data to find performance patterns using Excel.</div>
+        <div class="p-stack">
+          <span class="p-tag">Microsoft Excel</span>
+          <span class="p-tag">Pivot Tables</span>
+          <span class="p-tag">Data Cleaning</span>
         </div>
       </div>
     </a>
@@ -502,7 +589,7 @@ footer p{font-size:12px;color:var(--dim);}
     </div>
     <div class="ml-card reveal">
       <div class="ml-icon">📱</div>
-      <div class="ml-name">Phone Resale Price Prediction</div>
+      <div class="ml-name"><a href="https://github.com/gsanika/Phone_Resale_Price_Predictor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Phone Resale Price Prediction ↗</a></div>
       <div class="ml-desc">Estimates phone resale value from specs like brand, RAM, storage and battery.</div>
       <div class="ml-concepts">
         <span class="ml-tag">Python</span>
@@ -512,7 +599,7 @@ footer p{font-size:12px;color:var(--dim);}
     </div>
     <div class="ml-card reveal">
       <div class="ml-icon">💻</div>
-      <div class="ml-name">Laptop Price Prediction</div>
+      <div class="ml-name"><a href="https://github.com/gsanika/Laptop-Price-Predictor" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Laptop Price Prediction ↗</a></div>
       <div class="ml-desc">Predicts laptop price from user specs — processor, RAM, GPU, display and brand.</div>
       <div class="ml-concepts">
         <span class="ml-tag">Python</span>
